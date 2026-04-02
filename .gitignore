@@ -1,0 +1,5 @@
+.idea/
+Presentation/
+__pycache__/
+*.pyc
+.venv/
